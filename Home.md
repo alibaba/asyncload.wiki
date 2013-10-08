@@ -58,9 +58,13 @@
 <p>See the page for ChangeLog: [[ChangeLog]].</p>
 
 <h1>版本相关:</h1>
-<p>1. 建议版本：xxx </p>
-<p>2. maven依赖 ： 暂无 </p>
-
+<p>1. 建议版本：1.0.0 </p>
+<p>2. maven依赖 ：</p>
+<pre name="wiki-code" class="java">&lt;dependency&gt;
+    &lt;groupId&gt;com.alibaba.asyncload&lt;/groupId&gt;
+    &lt;artifactId&gt;asyncload&lt;/artifactId&gt;
+    &lt;version&gt;1.0.0&lt;/version&gt;
+&lt;/dependency&gt;</pre>
 <p> </p>
 <h1>问题反馈</h1>
 <p>1.  <span style="color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">qq交流群： 161559791</span></p>
