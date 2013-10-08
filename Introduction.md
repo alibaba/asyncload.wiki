@@ -354,7 +354,7 @@ System.out.println(model2.getDetail());</pre>
 </ol> 
 <h1>最后</h1>
 
-<p>具体的代码可以访问：  <span style="font-family: Simsun; line-height: normal; font-size: medium;" class="Apple-style-span"><a href="https://github.com/agapple/asyncload">https://github.com/agapple/asyncload</a></span></p>
+<p>具体的代码可以访问：  <span style="font-family: Simsun; line-height: normal; font-size: medium;" class="Apple-style-span"><a href="https://github.com/alibaba/asyncload">https://github.com/alibaba/asyncload</a></span></p>
 
 <p> </p>
 
